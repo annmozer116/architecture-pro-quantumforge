@@ -1,0 +1,141 @@
+@startuml
+!define RECTANGLE class
+skinparam BackgroundColor #F0F0F0
+skinparam Shadowing false
+skinparam Class {
+    BackgroundColor White
+    BorderColor #333
+    ArrowColor #333
+}
+
+title Архитектура системы обновления векторного индекса
+
+package "Источники данных" {
+  [Task6/knowledge_base/\n📄 Файлы .txt] as SOURCE
+  note right of SOURCE
+    Исходные документы
+    Локальная папка с файлами
+  end note
+  
+  [STATE_FILE\n.index_state.json] as STATE
+  note right of STATE
+    Состояние индексации:
+    - Хэши файлов
+    - Метаданные
+    - Время модификации
+  end note
+}
+
+package "Компоненты системы" {
+  [run_scheduler.py\n📅 Планировщик] as SCHEDULER
+  note right of SCHEDULER
+    Запускает update_index.py
+    по расписанию
+    --interval hourly/daily/test
+  end note
+  
+  [update_index.py\n⚙️ Основной скрипт] as UPDATER
+  
+  component "IndexUpdater" as IU {
+    [StateManager] as SM
+    [DocumentProcessor] as DP
+    [JsonLogger] as JL
+  }
+}
+
+package "Обработка документов" {
+  [📝 Загрузка документов\nTextLoader] as LOADER
+  [🧩 Разделение на чанки\nRecursiveCharacterTextSplitter] as SPLITTER
+  [🔤 Создание эмбеддингов\nHuggingFaceEmbeddings] as EMBEDDER
+  note right of EMBEDDER
+    Модель:
+    sentence-transformers/
+    paraphrase-multilingual-mpnet-base-v2
+  end note
+}
+
+package "Хранилище" {
+  database "Векторная БД\nChromaDB" as CHROMA {
+    [Коллекция:\nquantumforge_knowledge_base] as COLLECTION
+    [Чанки + эмбеддинги] as VECTORS
+  }
+  
+  folder "Логи" as LOGS_FOLDER {
+    [📊 Логи обновлений\nindex_update_YYYYMMDD_HHMMSS.json] as LOGS
+    [📅 Логи планировщика\nscheduler_YYYYMMDD.log] as SCHED_LOGS
+  }
+  
+  folder "Кэш" as CACHE {
+    [Кэш моделей\nHuggingFace] as HF_CACHE
+  }
+}
+
+package "Запуск и мониторинг" {
+  [⏰ Cron / Шедулер] as CRON
+  [📊 Мониторинг логов] as MONITOR
+}
+
+' === Связи данных ===
+
+SOURCE --> LOADER : 📄 Чтение файлов
+STATE --> SM : 📊 Загрузка состояния
+
+LOADER --> SPLITTER : 📝 Документы
+SPLITTER --> EMBEDDER : 🧩 Чанки текста
+EMBEDDER --> VECTORS : 🔤 Векторные представления
+
+' === Поток управления ===
+
+CRON --> SCHEDULER : Запуск по расписанию
+SCHEDULER --> UPDATER : subprocess.run()
+UPDATER --> IU : Создание экземпляра
+
+IU --> DP : Обработка документов
+DP --> LOADER : Использование загрузчиков
+DP --> SPLITTER : Разделение на чанки
+DP --> EMBEDDER : Создание эмбеддингов
+DP --> CHROMA : Сохранение в БД
+
+' === Логирование ===
+
+UPDATER --> JL : Логирование операций
+JL --> LOGS : Сохранение JSON логов
+SCHEDULER --> SCHED_LOGS : Логи планировщика
+
+' === Состояние ===
+
+SM --> STATE : Чтение/запись состояния
+IU --> SM : Управление состоянием
+
+' === Кэширование ===
+
+EMBEDDER --> HF_CACHE : Использование кэша моделей
+
+' === Мониторинг ===
+
+LOGS --> MONITOR : Анализ логов
+SCHED_LOGS --> MONITOR : Мониторинг выполнения
+
+' === Конфигурация ===
+
+note top of UPDATER
+  Конфигурация:
+  - CHUNK_SIZE = 300
+  - CHUNK_OVERLAP = 200
+  - BATCH_SIZE = 300
+  - Таймаут: 15-60 мин
+end note
+
+' === Типы обновлений ===
+
+note left of UPDATER
+  Режимы работы:
+  1. Инкрементальное
+    - Только новые/измененные
+    - Быстрая обработка
+  2. Полная переиндексация
+    - --full-reindex флаг
+    - Пересоздание всей БД
+end note
+
+@enduml

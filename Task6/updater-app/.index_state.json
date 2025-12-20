@@ -1,0 +1,258 @@
+{
+  "last_updated": "2025-12-19T18:13:36.219886",
+  "processed_files": {
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/2.txt": {
+      "hash": "e3f33ee2873e218ad209be79df1f82cb",
+      "mtime": 1765979793.660405,
+      "chunks_count": 40,
+      "updated": "2025-12-19T17:48:26.180987"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/0.txt": {
+      "hash": "28fa26fa063dafeb7edc9fdff4bc0bc0",
+      "mtime": 1765979792.9292023,
+      "chunks_count": 496,
+      "updated": "2025-12-19T17:48:26.193481"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/1.txt": {
+      "hash": "b2cd1487e7871f03b3e331de885087d7",
+      "mtime": 1765979793.611447,
+      "chunks_count": 587,
+      "updated": "2025-12-19T17:48:26.207812"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/5.txt": {
+      "hash": "38f6421113f9baaf66d87b2ac2280855",
+      "mtime": 1765979794.6706204,
+      "chunks_count": 98,
+      "updated": "2025-12-19T17:52:04.696317"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/4.txt": {
+      "hash": "8e3ae3c8ad94134cfda9d8df3d496362",
+      "mtime": 1765979794.5529847,
+      "chunks_count": 200,
+      "updated": "2025-12-19T17:52:04.702154"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/6.txt": {
+      "hash": "9d9822946cd5701492fa54604dbc04b8",
+      "mtime": 1765979794.808263,
+      "chunks_count": 116,
+      "updated": "2025-12-19T17:52:04.705179"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/3.txt": {
+      "hash": "79550277d5dc85b3b0d2f66518da52b9",
+      "mtime": 1765979794.3201149,
+      "chunks_count": 579,
+      "updated": "2025-12-19T17:52:04.719487"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/15.txt": {
+      "hash": "f5facbf609d8194f8676f76a95ad3da4",
+      "mtime": 1765979797.0892816,
+      "chunks_count": 4,
+      "updated": "2025-12-19T17:55:01.213867"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/14.txt": {
+      "hash": "05a6cd187bb9c3e6c7a22a8af15bbe27",
+      "mtime": 1765979797.0812562,
+      "chunks_count": 720,
+      "updated": "2025-12-19T17:55:01.231604"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/16.txt": {
+      "hash": "c5f9978470c80d2a8108a2c073f18c3f",
+      "mtime": 1765979797.329561,
+      "chunks_count": 208,
+      "updated": "2025-12-19T17:55:01.236767"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/17.txt": {
+      "hash": "bdd98a1a6693c23d7c04e93c49db7523",
+      "mtime": 1765979798.0100605,
+      "chunks_count": 584,
+      "updated": "2025-12-19T17:55:01.251159"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/13.txt": {
+      "hash": "822cc5586db4e3753c994e07bf943943",
+      "mtime": 1765979796.247288,
+      "chunks_count": 269,
+      "updated": "2025-12-19T17:55:01.258118"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/12.txt": {
+      "hash": "c0dac022706fdee2e85543dbc4e4f202",
+      "mtime": 1765979795.9230676,
+      "chunks_count": 214,
+      "updated": "2025-12-19T17:55:01.263680"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/10.txt": {
+      "hash": "1a41302c4e0974a19a367711c8837456",
+      "mtime": 1765979795.5435147,
+      "chunks_count": 102,
+      "updated": "2025-12-19T17:55:01.266848"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/11.txt": {
+      "hash": "6ce0da83fdf673dd4ebf03f6ecb034b9",
+      "mtime": 1765979795.6694171,
+      "chunks_count": 108,
+      "updated": "2025-12-19T17:55:01.269623"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/9.txt": {
+      "hash": "c232a8e48aec31e2870fe70bded1d567",
+      "mtime": 1765979795.4225538,
+      "chunks_count": 38,
+      "updated": "2025-12-19T17:55:01.270781"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/8.txt": {
+      "hash": "df477a7456e8d03ba9e1d1bb4d01597d",
+      "mtime": 1765979795.374827,
+      "chunks_count": 236,
+      "updated": "2025-12-19T17:55:01.276622"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/7.txt": {
+      "hash": "f66670db5740e3a5f772ad0c6f7c8908",
+      "mtime": 1765979795.0959094,
+      "chunks_count": 244,
+      "updated": "2025-12-19T17:55:01.282827"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/20.txt": {
+      "hash": "2eb36d0ae6fdba21ff82c5cf6cd81688",
+      "mtime": 1765979798.4231012,
+      "chunks_count": 84,
+      "updated": "2025-12-19T17:55:01.285114"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/19.txt": {
+      "hash": "de02dbf1c3a9bf38f2f2ae91c4e1d5a9",
+      "mtime": 1765979798.3237705,
+      "chunks_count": 140,
+      "updated": "2025-12-19T17:55:01.288798"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/18.txt": {
+      "hash": "0e3222056f8167560def559657fe3d07",
+      "mtime": 1765979798.1592777,
+      "chunks_count": 128,
+      "updated": "2025-12-19T17:55:01.292044"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/29.txt": {
+      "hash": "c3b51f94d535b7e8d3866beeff14e08b",
+      "mtime": 1765979800.2538896,
+      "chunks_count": 72,
+      "updated": "2025-12-19T18:10:32.350045"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/28.txt": {
+      "hash": "11d31dc346aaf76dd832274d5dcdfc03",
+      "mtime": 1765979800.1679418,
+      "chunks_count": 144,
+      "updated": "2025-12-19T18:10:32.356164"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/38.txt": {
+      "hash": "31ff2d534659c29b04113b093d487352",
+      "mtime": 1765979802.3493018,
+      "chunks_count": 104,
+      "updated": "2025-12-19T18:10:32.359056"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/39.txt": {
+      "hash": "99f788f3b5c2dc36ae8b5ffa27f42021",
+      "mtime": 1765979802.612731,
+      "chunks_count": 223,
+      "updated": "2025-12-19T18:10:32.364767"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/40.txt": {
+      "hash": "4e473b4bdb93bdb9191f37dc9317b543",
+      "mtime": 1765979802.6391742,
+      "chunks_count": 20,
+      "updated": "2025-12-19T18:10:32.365626"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/41.txt": {
+      "hash": "4148259a1e11a631bc2eb72b9394323e",
+      "mtime": 1765979803.3064847,
+      "chunks_count": 570,
+      "updated": "2025-12-19T18:10:32.379822"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/34.txt": {
+      "hash": "9e449b43e99a0ed0efe2ee0e25c2754c",
+      "mtime": 1765979801.3206155,
+      "chunks_count": 78,
+      "updated": "2025-12-19T18:10:32.382125"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/21.txt": {
+      "hash": "6737a6441e7c81d95e45237d3385d064",
+      "mtime": 1765979798.4659035,
+      "chunks_count": 34,
+      "updated": "2025-12-19T18:10:32.383285"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/35.txt": {
+      "hash": "9bac74ddb1e9a5f5f2bddf42938f0a55",
+      "mtime": 1765979801.3708646,
+      "chunks_count": 42,
+      "updated": "2025-12-19T18:10:32.384527"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/23.txt": {
+      "hash": "cc5ac80421139bb9f1b0c38528d75dbc",
+      "mtime": 1765979799.3413084,
+      "chunks_count": 643,
+      "updated": "2025-12-19T18:10:32.400553"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/37.txt": {
+      "hash": "9e25367c38da18201a82d77b7c2ba60a",
+      "mtime": 1765979802.2269523,
+      "chunks_count": 604,
+      "updated": "2025-12-19T18:10:32.416309"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/36.txt": {
+      "hash": "af24d493f91bea09c9668692f7ca6a3f",
+      "mtime": 1765979801.5224295,
+      "chunks_count": 125,
+      "updated": "2025-12-19T18:10:32.419763"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/22.txt": {
+      "hash": "b44e08d84411f9be5b223645d7a8955d",
+      "mtime": 1765979798.5816357,
+      "chunks_count": 100,
+      "updated": "2025-12-19T18:10:32.422465"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/26.txt": {
+      "hash": "e64d7062a503452d95085ef24a70668e",
+      "mtime": 1765979799.816852,
+      "chunks_count": 125,
+      "updated": "2025-12-19T18:10:32.425547"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/32.txt": {
+      "hash": "a1bfb18c3cfadb66238fef4c4f6b6490",
+      "mtime": 1765979801.17529,
+      "chunks_count": 325,
+      "updated": "2025-12-19T18:10:32.433431"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/33.txt": {
+      "hash": "d8ec4abca9ea5ef190bf3565f29a1b05",
+      "mtime": 1765979801.2283795,
+      "chunks_count": 41,
+      "updated": "2025-12-19T18:10:32.434706"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/27.txt": {
+      "hash": "d3ecb450c0cbea0bd5373fd842dee12e",
+      "mtime": 1765979800.001639,
+      "chunks_count": 159,
+      "updated": "2025-12-19T18:10:32.438712"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/31.txt": {
+      "hash": "27275043df03c24812c25bf72a7aa668",
+      "mtime": 1765979800.8081942,
+      "chunks_count": 347,
+      "updated": "2025-12-19T18:10:32.447567"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/25.txt": {
+      "hash": "bb498870d7310b6f0cfa0377dddecc60",
+      "mtime": 1765979799.6727352,
+      "chunks_count": 241,
+      "updated": "2025-12-19T18:10:32.453508"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/24.txt": {
+      "hash": "ab0de5f5369b3e5da301070d6b0395d7",
+      "mtime": 1765979799.3970397,
+      "chunks_count": 45,
+      "updated": "2025-12-19T18:10:32.454828"
+    },
+    "/Users/annamozer/Documents/VisualStudioProjects/ya-practicum/architecture-pro-quantumforge/Task6/knowledge_base/30.txt": {
+      "hash": "59652ffcdfc65209bffb5fada42a08fd",
+      "mtime": 1765979800.4066312,
+      "chunks_count": 128,
+      "updated": "2025-12-19T18:10:32.458128"
+    }
+  },
+  "total_chunks": 9365
+}

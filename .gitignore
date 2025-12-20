@@ -1,0 +1,30 @@
+# Векторные БД (самое главное)
+chroma-db/
+
+# Модели и кэши
+models/
+cache/
+__pycache__/
+*.pyc
+
+# Окружение
+venv_ai_agent/
+venv/
+.env
+.env.local
+
+# Логи
+logs/
+*.log
+
+# Временные файлы
+tmp/
+*.tmp
+
+# Системные
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
