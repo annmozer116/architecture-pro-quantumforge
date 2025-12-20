@@ -1,0 +1,24 @@
+@startuml run_automated_test
+participant User
+participant main
+participant AnswerEvaluator
+participant ask_llm
+participant vector_store
+participant llm
+participant BotLogger
+
+User->>main: /test
+main->>AnswerEvaluator: run_automated_test()
+    
+loop Для каждого golden вопроса
+  AnswerEvaluator->>ask_llm: запрос с вопросом
+  bot_function->>vector_store: similarity_search() # МОЖЕТ ПРОВАЛИТЬСЯ: пустая БД
+  bot_function->>llm: invoke(prompt) # МОЖЕТ ПРОВАЛИТЬСЯ: модель недоступна
+  bot_function-->>AnswerEvaluator: ответ, чанки, источники
+  AnswerEvaluator->>AnswerEvaluator: evaluate_completeness()
+  AnswerEvaluator->>BotLogger: log_test_result()
+end
+    
+main-->>User: отчёт
+
+@enduml

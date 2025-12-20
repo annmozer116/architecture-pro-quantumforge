@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  index-updater:
+    build: .
+    container_name: rag-index-updater
+    restart: unless-stopped
+    volumes:
+      - ../../knowledge_base docs:/app/docs:ro                # Документы только для чтения 
+      - ./vector_store:/app/vector_store    # Векторная БД
+      - ./logs:/app/logs                    # Логи
+      - ./config:/app/config                # Конфигурация
+    environment:
+      - TZ=Europe/Moscow
+      - LOG_LEVEL=INFO
+    command: python scripts/run_scheduler.py --interval hourly
